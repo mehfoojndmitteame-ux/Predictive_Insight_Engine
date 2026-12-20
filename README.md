@@ -138,9 +138,6 @@ jupyter notebook
 - Model evaluation and performance comparison.
 - Bias-Variance trade-off and overfitting/underfitting.
 
-## 🎥 Project Explanation Video
-
-[Watch Project Explanation](https://drive.google.com/file/d/1O5BvlyUDxpHSTeFhZM_ecq_VofH5d0i0/view?usp=drive_link)
 
 ## 👨‍💻 Author
 
